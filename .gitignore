@@ -1,0 +1,6 @@
+portfolio.json
+.venv/
+__pycache__/
+*.pdf
+*.pyc
+.DS_Store
